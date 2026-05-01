@@ -3,7 +3,7 @@
 
 Pocket Duels é um projeto inspirado no [Simulador de Corridas do Mario Kart com Node.js](https://github.com/digitalinnovationone/formacao-nodejs/blob/main/03-projeto-mario-kart/readme.md) da [Formação Node.js Fundamentals da DIO](https://web.dio.me/track/formacao-nodejs-fundamentals) 
 
-Seu intuito é trocar a temática do Mario Kart para um Simulador de Combate entre personagens de Pokémon e Yu-Gi-Oh!, adaptando os termos do projeto original.
+Seu intuito é trocar a temática do Mario Kart para um Simulador de Duelo entre personagens de Pokémon e Yu-Gi-Oh!, adaptando os termos do projeto original.
 
 ---
 
